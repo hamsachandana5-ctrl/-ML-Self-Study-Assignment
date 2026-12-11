@@ -1,0 +1,23 @@
+import numpy as np
+np.random.seed(42)
+arr = np.random.randint(1, 101, 20)
+print("Q33 - Original Array:")
+print(arr)
+print("\nQ34 - Maximum:", np.max(arr))
+print("Q34 - Minimum:", np.min(arr))
+print("\nQ35 - Mean:", np.mean(arr))
+print("Q35 - Median:", np.median(arr))
+sorted_arr = np.sort(arr)
+print("\nQ36 - Sorted Array:")
+print(sorted_arr)
+even_numbers = arr[arr % 2 == 0]
+print("\nQ37 - Even Numbers:")
+print(even_numbers)
+matrix = arr.reshape(4, 5)
+print("\nQ38 - 4x5 Matrix:")
+print(matrix)
+print("\nQ39 - Row Sums:")
+print(np.sum(matrix, axis=1))
+
+print("Q39 - Column Sums:")
+print(np.sum(matrix, axis=0))
